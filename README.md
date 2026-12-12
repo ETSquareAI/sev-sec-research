@@ -1,4 +1,4 @@
-# SEV — SEC Filing Research
+# SEV — SEC Filings & Financials
 
 Start from a research topic, not a ticker: find companies whose SEC filings discuss an event or theme, narrow them with financial conditions, then dig into the evidence.
 
