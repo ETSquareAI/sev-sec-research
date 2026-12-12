@@ -1,7 +1,7 @@
 {
   "name": "sev-sec-research",
   "displayName": "SEV — Company Intelligence",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Research backed by SEC filings. Start with a business question, no ticker required: discover which companies discuss events, risks and emerging trends, compare financial performance, analyze business segments and explore what management disclosed. Trace findings back to original SEC filings.",
   "author": {
     "name": "ETSquare AI, LLC",
