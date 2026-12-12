@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "sev": {
+      "type": "http",
+      "url": "https://etsquare.ai/mcp"
+    }
+  }
+}

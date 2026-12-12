@@ -1,0 +1,31 @@
+{
+  "name": "sev-sec-research",
+  "displayName": "SEV — SEC Filing Research",
+  "version": "1.0.0",
+  "description": "Start from a research topic, not a ticker: find companies whose SEC filings discuss an event or theme, narrow them with financial conditions, then dig into the evidence.",
+  "author": {
+    "name": "ETSquare AI, LLC",
+    "url": "https://etsquare.ai"
+  },
+  "homepage": "https://etsquare.ai/documentation#connect-claude",
+  "repository": "https://github.com/ETSquareAI/sev-sec-research",
+  "license": "MIT",
+  "keywords": [
+    "SEC filings",
+    "EDGAR",
+    "10-K",
+    "10-Q",
+    "company screening",
+    "event research",
+    "risk factors",
+    "reported financials",
+    "XBRL",
+    "financial research",
+    "public companies"
+  ],
+  "icon": "./assets/sev-app-icon.png",
+  "documentationUrl": "https://etsquare.ai/documentation",
+  "supportUrl": "https://etsquare.ai/support",
+  "privacyPolicyUrl": "https://etsquare.ai/privacy",
+  "termsOfServiceUrl": "https://etsquare.ai/terms"
+}
