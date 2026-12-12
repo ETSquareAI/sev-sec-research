@@ -23,7 +23,7 @@
     "financial research",
     "public companies"
   ],
-  "icon": "./assets/sev-app-icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://etsquare.ai/documentation",
   "supportUrl": "https://etsquare.ai/support",
   "privacyPolicyUrl": "https://etsquare.ai/privacy",
