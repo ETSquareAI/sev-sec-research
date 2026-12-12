@@ -12,8 +12,8 @@ When you do not know which companies an event, risk or trend touches, SEV finds 
 
 1. **Find.** Ask about a topic, for example "which companies report exposure to X?". SEV searches the text of 10-K and 10-Q filings and returns the companies with the original passages, checked for relevance.
 2. **Narrow.** Add conditions on reported figures to the same question, such as revenue growth versus the prior year or an operating margin above a level. SEV checks the conditions against each company's reported figures:
-   - companies that fail a condition are left out;
-   - companies whose figures could not be checked are marked as not verified.
+   - companies already found to fail a condition are left out;
+   - each remaining company's figures show whether it meets each condition, or that it could not be checked.
 
    Conditions also work on their own, within an industry, within a list of tickers, or across all covered companies.
 3. **Dive deeper.** For the companies that remain, get any of 133 named measures, breakdowns by segment, product and geography, and the full passage with its surrounding context.
@@ -22,7 +22,7 @@ When you do not know which companies an event, risk or trend touches, SEV finds 
 
 - **Financials you can audit.** 133 named measures computed from each company's own XBRL data: income statement, balance sheet and cash flow lines, margins, returns, liquidity, working-capital efficiency, cash-flow quality, coverage, capital returns, and industry measures for banks, insurers and utilities. Available by fiscal year, and many also by quarter and year to date, with prior-year comparisons.
 - **A source for every number.** Each figure names its filing and period and, where available, links to the exact cell in the SEC document.
-- **Breakdowns that reconcile.** Revenue and other figures by segment, product and geography, shown only when the parts agree with the company's reported total.
+- **Breakdowns with citations.** Revenue and other figures by segment, product and geography. Each part cites its place in the filing and is marked when SEV hasn't reconciled it with the company's reported total.
 - **No guessed numbers.** When a figure cannot be confirmed on the financial statements, or the company reports none, SEV says so and gives the reason. It never fills a gap with an estimate.
 
 ## Skills in this plugin
@@ -32,6 +32,15 @@ Three skills follow the same path:
 - `find-companies`: from a topic to the companies, with filing evidence.
 - `narrow-with-financials`: financial conditions, with a topic or on their own.
 - `dive-deeper`: figures for named companies, and the full passage to read before quoting it.
+
+## Example prompts
+
+Each was run against SEV's live service. Each search uses one unit of your allowance.
+
+1. **Find companies from a topic.** "Which companies describe disruption to shipping through the Red Sea or the Strait of Hormuz?"
+2. **Find and narrow with financial conditions.** "Which restaurant companies reported declining guest traffic while growing revenue and expanding operating margins in their latest fiscal year?"
+3. **Financial conditions on their own.** "Which companies in SIC 2834 had positive operating cash flow and grew revenue by more than 15% in their latest fiscal year versus the prior year?"
+4. **Dive deeper into one company.** "Break down Walmart's revenue by geography for the fiscal year ended 2026-01-31, and show where each figure comes from." (with the ticker WMT)
 
 ## Where it works and how you sign in
 

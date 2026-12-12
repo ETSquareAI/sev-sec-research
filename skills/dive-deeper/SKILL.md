@@ -20,7 +20,7 @@ When you report the figures:
 - Link each figure's source. Use the link to the exact place in the SEC document when SEV gives one; otherwise link the filing.
 - When SEV doesn't show a figure, give the reason it states, such as "Not confirmed on the financial statements" or "None reported in this filing". Don't replace the figure with an estimate.
 - If you calculate something yourself from figures SEV returned, label it as your calculation and show the inputs.
-- SEV shows a breakdown only when its parts agree with the company's reported total. If it withholds a breakdown, say so; don't assemble the parts yourself.
+- Each breakdown row cites its place in the filing. SEV marks rows as unchecked when it hasn't reconciled them with the company's reported total; report those as reported figures that SEV hasn't reconciled. If SEV withholds a breakdown, say so; don't assemble the parts yourself.
 - Figures show what was reported, not why it changed. For reasons, read the company's own explanation in its filing.
 
 ## Full passages

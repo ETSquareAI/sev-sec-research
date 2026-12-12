@@ -10,7 +10,7 @@ SEV checks numeric conditions against the figures companies reported in their fi
 ## What a condition can say
 
 - A reported figure above or below a value. Examples: "operating margin above 20%", "net income below zero".
-- A change versus the same period a year earlier. Examples: "revenue grew more than 10% versus the prior fiscal year", "operating income declined".
+- A change versus the same period a year earlier. Examples: "revenue grew more than 10% versus the prior fiscal year", "operating income declined". Word growth as a change, such as "grew revenue by more than 15% versus the prior year"; in testing, SEV did not match the phrase "revenue growth above 15%" to a measure.
 - For the latest reported fiscal year, or a fiscal year the user names. Keep every condition in one question on the same year.
 - For the company as a whole. A condition on one segment or product line isn't checked against figures.
 - Conditions can be combined with "and", "or" and "not". Keep to a few measures in one question.
@@ -23,13 +23,13 @@ SEV checks numeric conditions against the figures companies reported in their fi
 - Put the topic and the conditions in one question. Example: "Which companies describe supply disruption from tariffs on imported components, and grew revenue by more than 5% in their latest fiscal year versus the prior year?"
 - To narrow across all companies or within industries, leave `tickers` out. `sic_codes` is fine.
 - If the user already has a list of tickers, there is nothing to narrow. Look up those companies' figures instead (see dive-deeper).
-- Companies whose figures fail a condition are left out.
-- Companies whose figures couldn't be checked may still appear, marked as not verified. Report them as unverified, not as matches.
+- SEV leaves out companies it has already found to fail a condition. A company can still appear with figures that show it fails a condition, or with figures that couldn't be checked.
+- Check each company's figures against every condition. Report only companies that meet all of them as matches; report the others as failing or unverified.
 
 ## Conditions without a topic
 
 - Ask for companies that meet the conditions. Scope the question with `sic_codes`, with `tickers`, by naming an industry in the question, or not at all.
-  - Example: "Which companies in SIC 2834 had positive operating cash flow and revenue growth above 15% in their latest fiscal year?"
+  - Example: "Which companies in SIC 2834 had positive operating cash flow and grew revenue by more than 15% in their latest fiscal year versus the prior year?"
 - SEV returns the companies it verified, with the figures it checked.
 - SEV checks the larger companies first, and says when it didn't check every company. In that case the list may be incomplete; tell the user.
 - A question that asks for figures with no condition and no tickers returns no companies. Add a condition, or pass tickers.
