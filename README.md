@@ -1,10 +1,12 @@
-# SEV — Public Company Intelligence
+# SEV — Company Intelligence
 
-**Discover companies. Compare financials. Verify the evidence.**
+**Research backed by SEC filings**
 
-Ask a business question and discover the public companies whose SEC filings discuss it, what management disclosed, and how their financial performance changed. Compare results across peers and trace every finding back to its source.
+Discover which companies discuss events, risks and emerging trends, compare financial performance, analyze business segments and explore what management actually disclosed. Trace findings back to original SEC filings.
 
-You do not need a ticker to start. When you do not know which companies an event, risk or trend affects, SEV finds them from what they disclose in SEC filings, narrows the list with financial conditions, and gives Claude the passages and figures for a deeper look.
+Start with a business question. No ticker required.
+
+When you do not know which companies an event, risk or trend touches, SEV finds them from what they disclose in SEC filings, narrows the list with financial conditions, and gives Claude the passages and figures for a deeper look.
 
 ## How it works
 

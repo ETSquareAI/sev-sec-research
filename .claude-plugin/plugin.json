@@ -1,8 +1,8 @@
 {
   "name": "sev-sec-research",
-  "displayName": "SEV — Public Company Intelligence",
+  "displayName": "SEV — Company Intelligence",
   "version": "1.0.0",
-  "description": "Ask a business question and discover the public companies whose SEC filings discuss it, what management disclosed, and how their financial performance changed. Compare results across peers and trace every finding back to its source.",
+  "description": "Research backed by SEC filings. Start with a business question, no ticker required: discover which companies discuss events, risks and emerging trends, compare financial performance, analyze business segments and explore what management disclosed. Trace findings back to original SEC filings.",
   "author": {
     "name": "ETSquare AI, LLC",
     "url": "https://etsquare.ai"
