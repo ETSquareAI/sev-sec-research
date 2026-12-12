@@ -1,6 +1,8 @@
-# SEV — SEC Filings & Financials
+# SEV — Public Company Intelligence
 
-Start from a research topic, not a ticker: find companies whose SEC filings discuss an event or theme, narrow them with financial conditions, then dig into the evidence.
+**Discover companies. Compare financials. Verify the evidence.**
+
+Ask a business question and discover the public companies whose SEC filings discuss it, what management disclosed, and how their financial performance changed. Compare results across peers and trace every finding back to its source.
 
 You do not need a ticker to start. When you do not know which companies an event, risk or trend affects, SEV finds them from what they disclose in SEC filings, narrows the list with financial conditions, and gives Claude the passages and figures for a deeper look.
 
